@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+  xmlns:content="http://purl.org/rss/1.0/modules/content/"
+  xmlns:dc="http://purl.org/dc/elements/1.1/"
+  xmlns:atom="http://www.w3.org/2005/Atom"
+  xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>The Daily Orbit</title>
+    <link>https://beyondgitcom.github.io/roofeed-demo-feed/orbit/</link>
+    <atom:link href="https://beyondgitcom.github.io/roofeed-demo-feed/feeds/orbit.xml" rel="self" type="application/rss+xml" />
+    <description>Fictional space and astronomy dispatches for screenshot use only.</description>
+    <language>en</language>
+    <lastBuildDate>Fri, 08 May 2026 09:15:00 GMT</lastBuildDate>
+    <item>
+      <title>JWST Captures the Faintest Galaxies Yet Seen at Cosmic Dawn</title>
+      <link>https://beyondgitcom.github.io/roofeed-demo-feed/orbit/jwst-cosmic-dawn</link>
+      <guid isPermaLink="false">orbit-jwst-cosmic-dawn</guid>
+      <pubDate>Fri, 08 May 2026 09:15:00 GMT</pubDate>
+      <dc:creator>Esme Halloran</dc:creator>
+      <description>A 200-hour exposure has resolved a population of dwarf galaxies barely 300 million years after the Big Bang — and they're stranger than the models predicted.</description>
+      <content:encoded><![CDATA[<p><img src="https://beyondgitcom.github.io/roofeed-demo-feed/images/orbit-jwst.jpg" alt="JWST Captures the Faintest Galaxies Yet Seen at Cosmic Dawn" /></p>
+<p>The new survey, published this week, pushes the redshift limit further than anyone expected so soon after launch.</p>
+<p>What surprised the team wasn't the count. It was the colours. These galaxies appear to be shedding dust at a pace that doesn't fit any current formation model, which means somebody's chemistry homework is about to get redone.</p>
+<p>&quot;We knew the early universe would be weird,&quot; the lead author told us. &quot;We didn't expect it to be this weird this quickly.&quot;</p>]]></content:encoded>
+      <media:content url="https://beyondgitcom.github.io/roofeed-demo-feed/images/orbit-jwst.jpg" medium="image" />
+      <enclosure url="https://beyondgitcom.github.io/roofeed-demo-feed/images/orbit-jwst.jpg" type="image/jpeg" length="0" />
+    </item>
+    <item>
+      <title>A Year on Titan: What Dragonfly Will Actually Do When It Lands</title>
+      <link>https://beyondgitcom.github.io/roofeed-demo-feed/orbit/dragonfly-titan</link>
+      <guid isPermaLink="false">orbit-dragonfly-titan</guid>
+      <pubDate>Wed, 06 May 2026 14:00:00 GMT</pubDate>
+      <dc:creator>Tomás Berger</dc:creator>
+      <description>The rotorcraft launches in 2027. Here's a grounded look at the first 12 Earth-months of operations on Saturn's strangest moon.</description>
+      <content:encoded><![CDATA[<p><img src="https://beyondgitcom.github.io/roofeed-demo-feed/images/orbit-titan.jpg" alt="A Year on Titan: What Dragonfly Will Actually Do When It Lands" /></p>
+<p>Most coverage of Dragonfly stops at the cool factor: a quadcopter on Titan, methane lakes, orange skies. The mission plan is more interesting than that.</p>
+<p>The first six months are mostly listening. Seismometer data, atmospheric chemistry, and a slow survey of the Selk crater region. Only after that does the vehicle attempt its first long flight — about 8 km, which would already be the longest powered flight ever on another world.</p>]]></content:encoded>
+      <media:content url="https://beyondgitcom.github.io/roofeed-demo-feed/images/orbit-titan.jpg" medium="image" />
+      <enclosure url="https://beyondgitcom.github.io/roofeed-demo-feed/images/orbit-titan.jpg" type="image/jpeg" length="0" />
+    </item>
+    <item>
+      <title>The Forgotten Soviet Probe Still Drifting Toward Venus</title>
+      <link>https://beyondgitcom.github.io/roofeed-demo-feed/orbit/soviet-venus-probe</link>
+      <guid isPermaLink="false">orbit-soviet-venus-probe</guid>
+      <pubDate>Sun, 03 May 2026 08:30:00 GMT</pubDate>
+      <dc:creator>Esme Halloran</dc:creator>
+      <description>Launched in 1972, lost to a stuck upper stage, and quietly tracked ever since. It will finally arrive — somewhere — late next year.</description>
+      <content:encoded><![CDATA[<p><img src="https://beyondgitcom.github.io/roofeed-demo-feed/images/orbit-venus.jpg" alt="The Forgotten Soviet Probe Still Drifting Toward Venus" /></p>
+<p>Kosmos 482 was never supposed to leave Earth orbit, and for fifty-three years it hasn't. A new tracking analysis suggests its decaying orbit will finally drop it into the atmosphere in late 2027.</p>
+<p>The lander capsule was built to survive Venus. It will probably survive re-entry too, which means a half-tonne titanium sphere is going to land somewhere on Earth, intact, at terminal velocity. Nobody knows where.</p>]]></content:encoded>
+      <media:content url="https://beyondgitcom.github.io/roofeed-demo-feed/images/orbit-venus.jpg" medium="image" />
+      <enclosure url="https://beyondgitcom.github.io/roofeed-demo-feed/images/orbit-venus.jpg" type="image/jpeg" length="0" />
+    </item>
+  </channel>
+</rss>

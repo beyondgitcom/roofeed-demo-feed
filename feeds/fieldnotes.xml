@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+  xmlns:content="http://purl.org/rss/1.0/modules/content/"
+  xmlns:dc="http://purl.org/dc/elements/1.1/"
+  xmlns:atom="http://www.w3.org/2005/Atom"
+  xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>Field Notes Weekly</title>
+    <link>https://beyondgitcom.github.io/roofeed-demo-feed/fieldnotes/</link>
+    <atom:link href="https://beyondgitcom.github.io/roofeed-demo-feed/feeds/fieldnotes.xml" rel="self" type="application/rss+xml" />
+    <description>Fictional outdoors and natural-history writing for screenshot use only.</description>
+    <language>en</language>
+    <lastBuildDate>Fri, 08 May 2026 07:00:00 GMT</lastBuildDate>
+    <item>
+      <title>Tracking the Last Wild Beavers of the Cairngorms</title>
+      <link>https://beyondgitcom.github.io/roofeed-demo-feed/fieldnotes/cairngorms-beavers</link>
+      <guid isPermaLink="false">fieldnotes-cairngorms-beavers</guid>
+      <pubDate>Fri, 08 May 2026 07:00:00 GMT</pubDate>
+      <dc:creator>Mairi Ross</dc:creator>
+      <description>Three weeks at a remote loch with a field biologist who has spent a decade convincing the Scottish government these animals belong here.</description>
+      <content:encoded><![CDATA[<p><img src="https://beyondgitcom.github.io/roofeed-demo-feed/images/fieldnotes-beavers.jpg" alt="Tracking the Last Wild Beavers of the Cairngorms" /></p>
+<p>We arrived in the rain, of course. The hide is two hours from the nearest road and smells, faintly and pleasantly, of pine resin and old waterproofs.</p>
+<p>For the first four nights we saw nothing. On the fifth, a kit surfaced six metres from the hide and looked directly at us for what felt like a long time but was probably twenty seconds. It then did what beavers do, which is to ignore you completely and get on with its evening.</p>]]></content:encoded>
+      <media:content url="https://beyondgitcom.github.io/roofeed-demo-feed/images/fieldnotes-beavers.jpg" medium="image" />
+      <enclosure url="https://beyondgitcom.github.io/roofeed-demo-feed/images/fieldnotes-beavers.jpg" type="image/jpeg" length="0" />
+    </item>
+    <item>
+      <title>Why Bristlecone Pines Outlive Empires</title>
+      <link>https://beyondgitcom.github.io/roofeed-demo-feed/fieldnotes/bristlecone-pines</link>
+      <guid isPermaLink="false">fieldnotes-bristlecone-pines</guid>
+      <pubDate>Tue, 05 May 2026 11:20:00 GMT</pubDate>
+      <dc:creator>Henrik Lund</dc:creator>
+      <description>The oldest non-clonal organism on Earth is a pine that has been quietly photosynthesising since before the pyramids. Its survival strategy is mostly about saying no.</description>
+      <content:encoded><![CDATA[<p><img src="https://beyondgitcom.github.io/roofeed-demo-feed/images/fieldnotes-bristlecone.jpg" alt="Why Bristlecone Pines Outlive Empires" /></p>
+<p>Methuselah is somewhere in the White Mountains of California. Its exact location is kept secret, which is sensible, because the species has a lesson worth protecting.</p>
+<p>Bristlecones survive by being slow. They grow on poor soil at brutal altitude, with short seasons and bitter winters, and they like it that way. Move one to a comfortable lowland and it sulks, gets diseased, and dies young. The hostility is the point.</p>]]></content:encoded>
+      <media:content url="https://beyondgitcom.github.io/roofeed-demo-feed/images/fieldnotes-bristlecone.jpg" medium="image" />
+      <enclosure url="https://beyondgitcom.github.io/roofeed-demo-feed/images/fieldnotes-bristlecone.jpg" type="image/jpeg" length="0" />
+    </item>
+    <item>
+      <title>Field Guide: Identifying Lichens by Their Unhurried Logic</title>
+      <link>https://beyondgitcom.github.io/roofeed-demo-feed/fieldnotes/lichen-guide</link>
+      <guid isPermaLink="false">fieldnotes-lichen-guide</guid>
+      <pubDate>Sat, 02 May 2026 09:00:00 GMT</pubDate>
+      <dc:creator>Mairi Ross</dc:creator>
+      <description>Most lichens grow about a millimetre a year. That makes them slow, but it also makes them honest — once you learn to read the rules, the rocks start telling stories.</description>
+      <content:encoded><![CDATA[<p><img src="https://beyondgitcom.github.io/roofeed-demo-feed/images/fieldnotes-lichen.jpg" alt="Field Guide: Identifying Lichens by Their Unhurried Logic" /></p>
+<p>The first thing to know about lichens is that they are not a single organism. They are a fungus and an alga in a long, contented cohabitation, and the rules of the partnership decide what shape the lichen takes.</p>
+<p>Crustose lichens fuse to the rock and cannot be removed without taking some of the rock with them. Foliose lichens lift off in leafy lobes. Fruticose lichens grow upright, like miniature shrubs.</p>]]></content:encoded>
+      <media:content url="https://beyondgitcom.github.io/roofeed-demo-feed/images/fieldnotes-lichen.jpg" medium="image" />
+      <enclosure url="https://beyondgitcom.github.io/roofeed-demo-feed/images/fieldnotes-lichen.jpg" type="image/jpeg" length="0" />
+    </item>
+  </channel>
+</rss>

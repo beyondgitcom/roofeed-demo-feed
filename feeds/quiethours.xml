@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+  xmlns:content="http://purl.org/rss/1.0/modules/content/"
+  xmlns:dc="http://purl.org/dc/elements/1.1/"
+  xmlns:atom="http://www.w3.org/2005/Atom"
+  xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>Quiet Hours</title>
+    <link>https://beyondgitcom.github.io/roofeed-demo-feed/quiethours/</link>
+    <atom:link href="https://beyondgitcom.github.io/roofeed-demo-feed/feeds/quiethours.xml" rel="self" type="application/rss+xml" />
+    <description>Fictional longform essays on books and culture for screenshot use only.</description>
+    <language>en</language>
+    <lastBuildDate>Sat, 09 May 2026 06:00:00 GMT</lastBuildDate>
+    <item>
+      <title>What We Lost When Bookshops Stopped Smelling of Tobacco</title>
+      <link>https://beyondgitcom.github.io/roofeed-demo-feed/quiethours/bookshops-tobacco</link>
+      <guid isPermaLink="false">quiethours-bookshops-tobacco</guid>
+      <pubDate>Sat, 09 May 2026 06:00:00 GMT</pubDate>
+      <dc:creator>Edith Tarrant</dc:creator>
+      <description>An essay, not entirely nostalgic, about the texture of secondhand bookshops in the years before the smoking ban.</description>
+      <content:encoded><![CDATA[<p><img src="https://beyondgitcom.github.io/roofeed-demo-feed/images/quiethours-bookshop.jpg" alt="What We Lost When Bookshops Stopped Smelling of Tobacco" /></p>
+<p>I am not arguing for the return of indoor smoking. The ban was the right call. I am arguing that something specific went missing with the smell, and that we have not quite replaced it.</p>
+<p>The old bookshops smelled of pipe tobacco, paper, dust, and the particular damp of a building that had not been renovated since the war. You knew, walking in, that you were in a place where reading happened. The new bookshops smell of espresso and floor polish, which is fine, but not the same.</p>]]></content:encoded>
+      <media:content url="https://beyondgitcom.github.io/roofeed-demo-feed/images/quiethours-bookshop.jpg" medium="image" />
+      <enclosure url="https://beyondgitcom.github.io/roofeed-demo-feed/images/quiethours-bookshop.jpg" type="image/jpeg" length="0" />
+    </item>
+    <item>
+      <title>On Re-Reading: Why the Same Book Becomes a Different Book</title>
+      <link>https://beyondgitcom.github.io/roofeed-demo-feed/quiethours/rereading</link>
+      <guid isPermaLink="false">quiethours-rereading</guid>
+      <pubDate>Mon, 04 May 2026 08:45:00 GMT</pubDate>
+      <dc:creator>Edith Tarrant</dc:creator>
+      <description>The text doesn't change. You do. A meditation on the books we return to and the readers we used to be.</description>
+      <content:encoded><![CDATA[<p><img src="https://beyondgitcom.github.io/roofeed-demo-feed/images/quiethours-rereading.jpg" alt="On Re-Reading: Why the Same Book Becomes a Different Book" /></p>
+<p>I first read Middlemarch when I was nineteen, and I thought it was a book about marriage. I read it again at thirty-four, and I realised it was a book about provincial ambition. I am told that if I read it again at sixty I will discover it is a book about disappointment. I look forward to that reading, and I dread it.</p>
+<p>Re-reading is not nostalgia. It is the only way to measure your own drift.</p>]]></content:encoded>
+      <media:content url="https://beyondgitcom.github.io/roofeed-demo-feed/images/quiethours-rereading.jpg" medium="image" />
+      <enclosure url="https://beyondgitcom.github.io/roofeed-demo-feed/images/quiethours-rereading.jpg" type="image/jpeg" length="0" />
+    </item>
+    <item>
+      <title>A Defence of Slow Television</title>
+      <link>https://beyondgitcom.github.io/roofeed-demo-feed/quiethours/slow-television</link>
+      <guid isPermaLink="false">quiethours-slow-television</guid>
+      <pubDate>Sat, 02 May 2026 20:15:00 GMT</pubDate>
+      <dc:creator>Soren Aalberg</dc:creator>
+      <description>Eight hours of a train journey from Bergen to Oslo, with no commentary and no narrative arc. Why does anyone watch? Why does it work?</description>
+      <content:encoded><![CDATA[<p><img src="https://beyondgitcom.github.io/roofeed-demo-feed/images/quiethours-slowtv.jpg" alt="A Defence of Slow Television" /></p>
+<p>Slow television began as a mild Norwegian provocation in 2009: an unbroken seven-hour broadcast of a train journey, filmed from the front of the locomotive. A million viewers tuned in. Nobody could quite explain why.</p>
+<p>What it offers, I think, is the opposite of every other television. There is no plot to keep up with. There is no music telling you what to feel. There is a window, and weather, and time, and the particular unhurried fact of arrival.</p>]]></content:encoded>
+      <media:content url="https://beyondgitcom.github.io/roofeed-demo-feed/images/quiethours-slowtv.jpg" medium="image" />
+      <enclosure url="https://beyondgitcom.github.io/roofeed-demo-feed/images/quiethours-slowtv.jpg" type="image/jpeg" length="0" />
+    </item>
+  </channel>
+</rss>

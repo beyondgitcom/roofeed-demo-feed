@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+  xmlns:content="http://purl.org/rss/1.0/modules/content/"
+  xmlns:dc="http://purl.org/dc/elements/1.1/"
+  xmlns:atom="http://www.w3.org/2005/Atom"
+  xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>Bramble &amp; Crust</title>
+    <link>https://beyondgitcom.github.io/roofeed-demo-feed/bramble/</link>
+    <atom:link href="https://beyondgitcom.github.io/roofeed-demo-feed/feeds/bramble.xml" rel="self" type="application/rss+xml" />
+    <description>Fictional home-cooking and baking notes for screenshot use only.</description>
+    <language>en</language>
+    <lastBuildDate>Fri, 08 May 2026 17:00:00 GMT</lastBuildDate>
+    <item>
+      <title>A Sourdough Schedule That Fits a 9-to-5</title>
+      <link>https://beyondgitcom.github.io/roofeed-demo-feed/bramble/sourdough-9to5</link>
+      <guid isPermaLink="false">bramble-sourdough-9to5</guid>
+      <pubDate>Fri, 08 May 2026 17:00:00 GMT</pubDate>
+      <dc:creator>Inés Vega</dc:creator>
+      <description>Most sourdough recipes assume you're home all day. This one assumes you're not, and produces a loaf that's better for the patience.</description>
+      <content:encoded><![CDATA[<p><img src="https://beyondgitcom.github.io/roofeed-demo-feed/images/bramble-sourdough.jpg" alt="A Sourdough Schedule That Fits a 9-to-5" /></p>
+<p>The standard sourdough schedule is hostile to anyone with a job. Feed the starter at 7am. Mix at 10. Stretch and fold every thirty minutes for three hours. Bulk ferment until it's done. None of this works if you're in a meeting.</p>
+<p>The trick is the fridge. A long, cold bulk fermentation — sixteen to twenty hours — does the work overnight, with no attention required. The bread that comes out is more sour, more open, and frankly more interesting than anything the textbook schedule produces.</p>]]></content:encoded>
+      <media:content url="https://beyondgitcom.github.io/roofeed-demo-feed/images/bramble-sourdough.jpg" medium="image" />
+      <enclosure url="https://beyondgitcom.github.io/roofeed-demo-feed/images/bramble-sourdough.jpg" type="image/jpeg" length="0" />
+    </item>
+    <item>
+      <title>On the Quiet Genius of Braised Cabbage</title>
+      <link>https://beyondgitcom.github.io/roofeed-demo-feed/bramble/braised-cabbage</link>
+      <guid isPermaLink="false">bramble-braised-cabbage</guid>
+      <pubDate>Wed, 06 May 2026 18:30:00 GMT</pubDate>
+      <dc:creator>Inés Vega</dc:creator>
+      <description>Cheap, slow, almost impossible to ruin, and better the next day. A defence of one of the most underrated vegetables in the kitchen.</description>
+      <content:encoded><![CDATA[<p><img src="https://beyondgitcom.github.io/roofeed-demo-feed/images/bramble-cabbage.jpg" alt="On the Quiet Genius of Braised Cabbage" /></p>
+<p>Cabbage gets a bad reputation it does not deserve. The bad reputation comes from boiling, which destroys cabbage as thoroughly as it destroys most things, and from school cafeterias, which destroy everything.</p>
+<p>Braised cabbage is something else entirely. A wedge in a heavy pan with butter, a splash of cider, a bay leaf, and forty minutes on a low flame. What comes out is sweet, faintly nutty, and unrecognisable as the same vegetable.</p>]]></content:encoded>
+      <media:content url="https://beyondgitcom.github.io/roofeed-demo-feed/images/bramble-cabbage.jpg" medium="image" />
+      <enclosure url="https://beyondgitcom.github.io/roofeed-demo-feed/images/bramble-cabbage.jpg" type="image/jpeg" length="0" />
+    </item>
+    <item>
+      <title>Twelve Things to Do With a Lemon Before It Turns</title>
+      <link>https://beyondgitcom.github.io/roofeed-demo-feed/bramble/lemon-uses</link>
+      <guid isPermaLink="false">bramble-lemon-uses</guid>
+      <pubDate>Fri, 01 May 2026 12:00:00 GMT</pubDate>
+      <dc:creator>Marco Pellegrini</dc:creator>
+      <description>A lemon left on the counter has roughly eight days. Here's a small library of uses, ordered by how soon you should get to them.</description>
+      <content:encoded><![CDATA[<p><img src="https://beyondgitcom.github.io/roofeed-demo-feed/images/bramble-lemon.jpg" alt="Twelve Things to Do With a Lemon Before It Turns" /></p>
+<p>We are bad at lemons. We buy them in bags of six because they are cheap that way, use one for a salad dressing, and forget about the other five until they are stiff little leather balls in the bottom of the fruit bowl.</p>
+<p>The first three days are for the zest, which is where most of the flavour lives. The next three are for juice, which keeps in the fridge for a week. The last two days are for preserving — salt, sugar, or oil — and after that the lemon is no longer your concern.</p>]]></content:encoded>
+      <media:content url="https://beyondgitcom.github.io/roofeed-demo-feed/images/bramble-lemon.jpg" medium="image" />
+      <enclosure url="https://beyondgitcom.github.io/roofeed-demo-feed/images/bramble-lemon.jpg" type="image/jpeg" length="0" />
+    </item>
+  </channel>
+</rss>

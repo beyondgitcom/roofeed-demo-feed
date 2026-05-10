@@ -1,0 +1,182 @@
+{
+  "baseUrl": "https://beyondgitcom.github.io/roofeed-demo-feed",
+  "outlets": {
+    "orbit": {
+      "name": "The Daily Orbit",
+      "description": "Fictional space and astronomy dispatches for screenshot use only.",
+      "tagline": "Looking up, slowly."
+    },
+    "fieldnotes": {
+      "name": "Field Notes Weekly",
+      "description": "Fictional outdoors and natural-history writing for screenshot use only.",
+      "tagline": "Slow observation, in print."
+    },
+    "stackline": {
+      "name": "Stackline",
+      "description": "Fictional software-engineering essays for screenshot use only.",
+      "tagline": "Thinking out loud about systems."
+    },
+    "bramble": {
+      "name": "Bramble & Crust",
+      "description": "Fictional home-cooking and baking notes for screenshot use only.",
+      "tagline": "Recipes that fit a real week."
+    },
+    "quiethours": {
+      "name": "Quiet Hours",
+      "description": "Fictional longform essays on books and culture for screenshot use only.",
+      "tagline": "An unhurried magazine."
+    }
+  },
+  "items": [
+    {
+      "outlet": "orbit",
+      "guid": "jwst-cosmic-dawn",
+      "title": "JWST Captures the Faintest Galaxies Yet Seen at Cosmic Dawn",
+      "summary": "A 200-hour exposure has resolved a population of dwarf galaxies barely 300 million years after the Big Bang — and they're stranger than the models predicted.",
+      "body": "The new survey, published this week, pushes the redshift limit further than anyone expected so soon after launch.\n\nWhat surprised the team wasn't the count. It was the colours. These galaxies appear to be shedding dust at a pace that doesn't fit any current formation model, which means somebody's chemistry homework is about to get redone.\n\n\"We knew the early universe would be weird,\" the lead author told us. \"We didn't expect it to be this weird this quickly.\"",
+      "author": "Esme Halloran",
+      "pubDate": "2026-05-08T09:15:00Z",
+      "image": "images/orbit-jwst.jpg"
+    },
+    {
+      "outlet": "orbit",
+      "guid": "dragonfly-titan",
+      "title": "A Year on Titan: What Dragonfly Will Actually Do When It Lands",
+      "summary": "The rotorcraft launches in 2027. Here's a grounded look at the first 12 Earth-months of operations on Saturn's strangest moon.",
+      "body": "Most coverage of Dragonfly stops at the cool factor: a quadcopter on Titan, methane lakes, orange skies. The mission plan is more interesting than that.\n\nThe first six months are mostly listening. Seismometer data, atmospheric chemistry, and a slow survey of the Selk crater region. Only after that does the vehicle attempt its first long flight — about 8 km, which would already be the longest powered flight ever on another world.",
+      "author": "Tomás Berger",
+      "pubDate": "2026-05-06T14:00:00Z",
+      "image": "images/orbit-titan.jpg"
+    },
+    {
+      "outlet": "orbit",
+      "guid": "soviet-venus-probe",
+      "title": "The Forgotten Soviet Probe Still Drifting Toward Venus",
+      "summary": "Launched in 1972, lost to a stuck upper stage, and quietly tracked ever since. It will finally arrive — somewhere — late next year.",
+      "body": "Kosmos 482 was never supposed to leave Earth orbit, and for fifty-three years it hasn't. A new tracking analysis suggests its decaying orbit will finally drop it into the atmosphere in late 2027.\n\nThe lander capsule was built to survive Venus. It will probably survive re-entry too, which means a half-tonne titanium sphere is going to land somewhere on Earth, intact, at terminal velocity. Nobody knows where.",
+      "author": "Esme Halloran",
+      "pubDate": "2026-05-03T08:30:00Z",
+      "image": "images/orbit-venus.jpg"
+    },
+    {
+      "outlet": "fieldnotes",
+      "guid": "cairngorms-beavers",
+      "title": "Tracking the Last Wild Beavers of the Cairngorms",
+      "summary": "Three weeks at a remote loch with a field biologist who has spent a decade convincing the Scottish government these animals belong here.",
+      "body": "We arrived in the rain, of course. The hide is two hours from the nearest road and smells, faintly and pleasantly, of pine resin and old waterproofs.\n\nFor the first four nights we saw nothing. On the fifth, a kit surfaced six metres from the hide and looked directly at us for what felt like a long time but was probably twenty seconds. It then did what beavers do, which is to ignore you completely and get on with its evening.",
+      "author": "Mairi Ross",
+      "pubDate": "2026-05-08T07:00:00Z",
+      "image": "images/fieldnotes-beavers.jpg"
+    },
+    {
+      "outlet": "fieldnotes",
+      "guid": "bristlecone-pines",
+      "title": "Why Bristlecone Pines Outlive Empires",
+      "summary": "The oldest non-clonal organism on Earth is a pine that has been quietly photosynthesising since before the pyramids. Its survival strategy is mostly about saying no.",
+      "body": "Methuselah is somewhere in the White Mountains of California. Its exact location is kept secret, which is sensible, because the species has a lesson worth protecting.\n\nBristlecones survive by being slow. They grow on poor soil at brutal altitude, with short seasons and bitter winters, and they like it that way. Move one to a comfortable lowland and it sulks, gets diseased, and dies young. The hostility is the point.",
+      "author": "Henrik Lund",
+      "pubDate": "2026-05-05T11:20:00Z",
+      "image": "images/fieldnotes-bristlecone.jpg"
+    },
+    {
+      "outlet": "fieldnotes",
+      "guid": "lichen-guide",
+      "title": "Field Guide: Identifying Lichens by Their Unhurried Logic",
+      "summary": "Most lichens grow about a millimetre a year. That makes them slow, but it also makes them honest — once you learn to read the rules, the rocks start telling stories.",
+      "body": "The first thing to know about lichens is that they are not a single organism. They are a fungus and an alga in a long, contented cohabitation, and the rules of the partnership decide what shape the lichen takes.\n\nCrustose lichens fuse to the rock and cannot be removed without taking some of the rock with them. Foliose lichens lift off in leafy lobes. Fruticose lichens grow upright, like miniature shrubs.",
+      "author": "Mairi Ross",
+      "pubDate": "2026-05-02T09:00:00Z",
+      "image": "images/fieldnotes-lichen.jpg"
+    },
+    {
+      "outlet": "stackline",
+      "guid": "service-mesh-go",
+      "title": "We Replaced Our Service Mesh With 200 Lines of Go",
+      "summary": "After two years of yaml, sidecars, and 3am pages, we shipped a small library that does what we actually needed. Here's what we learned.",
+      "body": "We bought into the service mesh story in 2023, like everyone else. mTLS, retries, circuit breaking, observability — all from a sidecar, all free. It was a good story.\n\nThe story did not survive contact with our traffic. The sidecar added 18ms of P99 latency in our hot path. Debugging anything required understanding three control planes. And the things we actually used boiled down to: mutual TLS, a retry budget, and structured request logging. So we wrote those.",
+      "author": "Júlia Marín",
+      "pubDate": "2026-05-09T08:00:00Z",
+      "image": "images/stackline-mesh.jpg"
+    },
+    {
+      "outlet": "stackline",
+      "guid": "local-first-renaissance",
+      "title": "The Quiet Renaissance of Local-First Software",
+      "summary": "CRDTs, offline sync, and a generation of developers tired of building thin clients for someone else's database.",
+      "body": "The cloud-first model worked, for a while. Then a generation of users got tired of being logged out, of losing work to flaky wifi, of watching their notes app become unusable the moment a server in Virginia coughed.\n\nLocal-first is not nostalgia for desktop software. It is a careful set of constraints: the device owns the data, sync is eventual, conflicts are resolved with structure rather than 'last write wins'.",
+      "author": "Anil Krishnan",
+      "pubDate": "2026-05-07T10:30:00Z",
+      "image": "images/stackline-localfirst.jpg"
+    },
+    {
+      "outlet": "stackline",
+      "guid": "postgres-3am",
+      "title": "Why Your Postgres Is Slow at 3am (and Fast Every Other Hour)",
+      "summary": "A debugging story that ends, as most do, with autovacuum.",
+      "body": "The pages started in February. Always between 02:55 and 03:10 UTC. Always the same three queries. Always recovered without intervention.\n\nThe team's first instinct was a cron job. There wasn't one. Their second instinct was a backup window. There wasn't one of those either. The third instinct, after a week of staring at flame graphs, was correct: autovacuum was finally getting around to a table that hadn't been vacuumed in months, and the IO was crowding everything else out.",
+      "author": "Júlia Marín",
+      "pubDate": "2026-05-04T15:45:00Z",
+      "image": "images/stackline-postgres.jpg"
+    },
+    {
+      "outlet": "bramble",
+      "guid": "sourdough-9to5",
+      "title": "A Sourdough Schedule That Fits a 9-to-5",
+      "summary": "Most sourdough recipes assume you're home all day. This one assumes you're not, and produces a loaf that's better for the patience.",
+      "body": "The standard sourdough schedule is hostile to anyone with a job. Feed the starter at 7am. Mix at 10. Stretch and fold every thirty minutes for three hours. Bulk ferment until it's done. None of this works if you're in a meeting.\n\nThe trick is the fridge. A long, cold bulk fermentation — sixteen to twenty hours — does the work overnight, with no attention required. The bread that comes out is more sour, more open, and frankly more interesting than anything the textbook schedule produces.",
+      "author": "Inés Vega",
+      "pubDate": "2026-05-08T17:00:00Z",
+      "image": "images/bramble-sourdough.jpg"
+    },
+    {
+      "outlet": "bramble",
+      "guid": "braised-cabbage",
+      "title": "On the Quiet Genius of Braised Cabbage",
+      "summary": "Cheap, slow, almost impossible to ruin, and better the next day. A defence of one of the most underrated vegetables in the kitchen.",
+      "body": "Cabbage gets a bad reputation it does not deserve. The bad reputation comes from boiling, which destroys cabbage as thoroughly as it destroys most things, and from school cafeterias, which destroy everything.\n\nBraised cabbage is something else entirely. A wedge in a heavy pan with butter, a splash of cider, a bay leaf, and forty minutes on a low flame. What comes out is sweet, faintly nutty, and unrecognisable as the same vegetable.",
+      "author": "Inés Vega",
+      "pubDate": "2026-05-06T18:30:00Z",
+      "image": "images/bramble-cabbage.jpg"
+    },
+    {
+      "outlet": "bramble",
+      "guid": "lemon-uses",
+      "title": "Twelve Things to Do With a Lemon Before It Turns",
+      "summary": "A lemon left on the counter has roughly eight days. Here's a small library of uses, ordered by how soon you should get to them.",
+      "body": "We are bad at lemons. We buy them in bags of six because they are cheap that way, use one for a salad dressing, and forget about the other five until they are stiff little leather balls in the bottom of the fruit bowl.\n\nThe first three days are for the zest, which is where most of the flavour lives. The next three are for juice, which keeps in the fridge for a week. The last two days are for preserving — salt, sugar, or oil — and after that the lemon is no longer your concern.",
+      "author": "Marco Pellegrini",
+      "pubDate": "2026-05-01T12:00:00Z",
+      "image": "images/bramble-lemon.jpg"
+    },
+    {
+      "outlet": "quiethours",
+      "guid": "bookshops-tobacco",
+      "title": "What We Lost When Bookshops Stopped Smelling of Tobacco",
+      "summary": "An essay, not entirely nostalgic, about the texture of secondhand bookshops in the years before the smoking ban.",
+      "body": "I am not arguing for the return of indoor smoking. The ban was the right call. I am arguing that something specific went missing with the smell, and that we have not quite replaced it.\n\nThe old bookshops smelled of pipe tobacco, paper, dust, and the particular damp of a building that had not been renovated since the war. You knew, walking in, that you were in a place where reading happened. The new bookshops smell of espresso and floor polish, which is fine, but not the same.",
+      "author": "Edith Tarrant",
+      "pubDate": "2026-05-09T06:00:00Z",
+      "image": "images/quiethours-bookshop.jpg"
+    },
+    {
+      "outlet": "quiethours",
+      "guid": "rereading",
+      "title": "On Re-Reading: Why the Same Book Becomes a Different Book",
+      "summary": "The text doesn't change. You do. A meditation on the books we return to and the readers we used to be.",
+      "body": "I first read Middlemarch when I was nineteen, and I thought it was a book about marriage. I read it again at thirty-four, and I realised it was a book about provincial ambition. I am told that if I read it again at sixty I will discover it is a book about disappointment. I look forward to that reading, and I dread it.\n\nRe-reading is not nostalgia. It is the only way to measure your own drift.",
+      "author": "Edith Tarrant",
+      "pubDate": "2026-05-04T08:45:00Z",
+      "image": "images/quiethours-rereading.jpg"
+    },
+    {
+      "outlet": "quiethours",
+      "guid": "slow-television",
+      "title": "A Defence of Slow Television",
+      "summary": "Eight hours of a train journey from Bergen to Oslo, with no commentary and no narrative arc. Why does anyone watch? Why does it work?",
+      "body": "Slow television began as a mild Norwegian provocation in 2009: an unbroken seven-hour broadcast of a train journey, filmed from the front of the locomotive. A million viewers tuned in. Nobody could quite explain why.\n\nWhat it offers, I think, is the opposite of every other television. There is no plot to keep up with. There is no music telling you what to feel. There is a window, and weather, and time, and the particular unhurried fact of arrival.",
+      "author": "Soren Aalberg",
+      "pubDate": "2026-05-02T20:15:00Z",
+      "image": "images/quiethours-slowtv.jpg"
+    }
+  ]
+}

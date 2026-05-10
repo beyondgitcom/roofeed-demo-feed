@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+  xmlns:content="http://purl.org/rss/1.0/modules/content/"
+  xmlns:dc="http://purl.org/dc/elements/1.1/"
+  xmlns:atom="http://www.w3.org/2005/Atom"
+  xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>Stackline</title>
+    <link>https://beyondgitcom.github.io/roofeed-demo-feed/stackline/</link>
+    <atom:link href="https://beyondgitcom.github.io/roofeed-demo-feed/feeds/stackline.xml" rel="self" type="application/rss+xml" />
+    <description>Fictional software-engineering essays for screenshot use only.</description>
+    <language>en</language>
+    <lastBuildDate>Sat, 09 May 2026 08:00:00 GMT</lastBuildDate>
+    <item>
+      <title>We Replaced Our Service Mesh With 200 Lines of Go</title>
+      <link>https://beyondgitcom.github.io/roofeed-demo-feed/stackline/service-mesh-go</link>
+      <guid isPermaLink="false">stackline-service-mesh-go</guid>
+      <pubDate>Sat, 09 May 2026 08:00:00 GMT</pubDate>
+      <dc:creator>Júlia Marín</dc:creator>
+      <description>After two years of yaml, sidecars, and 3am pages, we shipped a small library that does what we actually needed. Here's what we learned.</description>
+      <content:encoded><![CDATA[<p><img src="https://beyondgitcom.github.io/roofeed-demo-feed/images/stackline-mesh.jpg" alt="We Replaced Our Service Mesh With 200 Lines of Go" /></p>
+<p>We bought into the service mesh story in 2023, like everyone else. mTLS, retries, circuit breaking, observability — all from a sidecar, all free. It was a good story.</p>
+<p>The story did not survive contact with our traffic. The sidecar added 18ms of P99 latency in our hot path. Debugging anything required understanding three control planes. And the things we actually used boiled down to: mutual TLS, a retry budget, and structured request logging. So we wrote those.</p>]]></content:encoded>
+      <media:content url="https://beyondgitcom.github.io/roofeed-demo-feed/images/stackline-mesh.jpg" medium="image" />
+      <enclosure url="https://beyondgitcom.github.io/roofeed-demo-feed/images/stackline-mesh.jpg" type="image/jpeg" length="0" />
+    </item>
+    <item>
+      <title>The Quiet Renaissance of Local-First Software</title>
+      <link>https://beyondgitcom.github.io/roofeed-demo-feed/stackline/local-first-renaissance</link>
+      <guid isPermaLink="false">stackline-local-first-renaissance</guid>
+      <pubDate>Thu, 07 May 2026 10:30:00 GMT</pubDate>
+      <dc:creator>Anil Krishnan</dc:creator>
+      <description>CRDTs, offline sync, and a generation of developers tired of building thin clients for someone else's database.</description>
+      <content:encoded><![CDATA[<p><img src="https://beyondgitcom.github.io/roofeed-demo-feed/images/stackline-localfirst.jpg" alt="The Quiet Renaissance of Local-First Software" /></p>
+<p>The cloud-first model worked, for a while. Then a generation of users got tired of being logged out, of losing work to flaky wifi, of watching their notes app become unusable the moment a server in Virginia coughed.</p>
+<p>Local-first is not nostalgia for desktop software. It is a careful set of constraints: the device owns the data, sync is eventual, conflicts are resolved with structure rather than 'last write wins'.</p>]]></content:encoded>
+      <media:content url="https://beyondgitcom.github.io/roofeed-demo-feed/images/stackline-localfirst.jpg" medium="image" />
+      <enclosure url="https://beyondgitcom.github.io/roofeed-demo-feed/images/stackline-localfirst.jpg" type="image/jpeg" length="0" />
+    </item>
+    <item>
+      <title>Why Your Postgres Is Slow at 3am (and Fast Every Other Hour)</title>
+      <link>https://beyondgitcom.github.io/roofeed-demo-feed/stackline/postgres-3am</link>
+      <guid isPermaLink="false">stackline-postgres-3am</guid>
+      <pubDate>Mon, 04 May 2026 15:45:00 GMT</pubDate>
+      <dc:creator>Júlia Marín</dc:creator>
+      <description>A debugging story that ends, as most do, with autovacuum.</description>
+      <content:encoded><![CDATA[<p><img src="https://beyondgitcom.github.io/roofeed-demo-feed/images/stackline-postgres.jpg" alt="Why Your Postgres Is Slow at 3am (and Fast Every Other Hour)" /></p>
+<p>The pages started in February. Always between 02:55 and 03:10 UTC. Always the same three queries. Always recovered without intervention.</p>
+<p>The team's first instinct was a cron job. There wasn't one. Their second instinct was a backup window. There wasn't one of those either. The third instinct, after a week of staring at flame graphs, was correct: autovacuum was finally getting around to a table that hadn't been vacuumed in months, and the IO was crowding everything else out.</p>]]></content:encoded>
+      <media:content url="https://beyondgitcom.github.io/roofeed-demo-feed/images/stackline-postgres.jpg" medium="image" />
+      <enclosure url="https://beyondgitcom.github.io/roofeed-demo-feed/images/stackline-postgres.jpg" type="image/jpeg" length="0" />
+    </item>
+  </channel>
+</rss>
